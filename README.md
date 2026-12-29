@@ -203,17 +203,19 @@ Development guidelines are available in [`AGENTS.md`](./AGENTS.md).
 
 ## Contributing
 
-Suggestions, bug reports, and improvements are welcome.
+We welcome contributions from developers around the world!
 
-If you would like to contribute:
+Whether you're a student, developer, designer, or open-source enthusiast,
+you can help improve KKÜYZT.
 
-1. Fork the repository.
-2. Create a feature branch.
-3. Implement your changes.
-4. Run the available quality checks.
-5. Submit a pull request with a clear description.
+- Read our [Contributing Guide](CONTRIBUTING.md).
+- Explore [Good First Issues](https://github.com/bicakciberk/kku-yzt-website/labels/good%20first%20issue).
+- Browse [Open Issues](https://github.com/bicakciberk/kku-yzt-website/issues).
+- Submit improvements through Pull Requests.
 
-Please follow the existing code conventions and design guidelines.
+Every contribution matters.
+
+**Built by students, for students.**
 
 ## Acknowledgements
 
